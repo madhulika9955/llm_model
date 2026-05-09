@@ -1,0 +1,9 @@
+# NOTE: This file is NOT used by Render deployment.
+# It originally contained a hardcoded Google API key, which is unsafe to keep in the repository.
+# Use app.py (Streamlit) and set GOOGLE_API_KEY via environment variables (Render) / .streamlit/secrets.toml (local).
+
+raise SystemExit(
+    "chatbot.iply is deprecated. Use Streamlit app.py for chat. "
+    "Set GOOGLE_API_KEY and deploy the Render service."
+)
+
